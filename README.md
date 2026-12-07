@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ayazmaxy
 - 👀 I’m interested in IOT project
-- 🌱 I’m currently learning IOT,Python,Ardiuno,RasberryPi
+- 🌱 I’m IOT,Python,Ardiuno,RasberryPi
 - - 📫 How to reach me at ayazmaxy@gmail.com
 - i have some interesting projects to share with you further
 - 
